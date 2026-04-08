@@ -1,0 +1,21 @@
+{
+  "name": "Productivity Dashboard",
+  "short_name": "ProDash",
+  "description": "A premium productivity and task management app built by Shubham.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1c1c1c",
+  "theme_color": "#8C5A3C",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
